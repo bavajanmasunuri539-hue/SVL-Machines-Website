@@ -71,7 +71,7 @@ def send_mail(row):
 
 @app.get("/")
 def home():
-    return send_from_directory("static", "index_updated.html")
+    return send_from_directory("static", "index.html")
 
 @app.get("/health")
 def health():
