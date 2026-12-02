@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SVL Machines website with backend
 
 Flask app: serves the site, stores quote enquiries in SQLite, emails the client, and gives an admin page.
@@ -18,3 +19,7 @@ Flask app: serves the site, stores quote enquiries in SQLite, emails the client,
 
 ## Deploy
 Any VPS or AWS EC2/Lightsail with Docker. Put Nginx or Caddy in front for HTTPS. Back up the /data volume.
+=======
+# SVL-Machines-Website
+SVL Machines – Professional machinery sourcing, import and export website featuring agricultural, industrial, construction, medical, food processing machinery, accessories, attachments and spare parts. Built with Python Flask, HTML, CSS and JavaScript.
+>>>>>>> origin/main
