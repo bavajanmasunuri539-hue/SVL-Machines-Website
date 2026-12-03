@@ -1,0 +1,19 @@
+node_modules
+dist
+.env
+*.db
+
+# Local backup files
+*.backup*
+*.process-backup
+*.services-backup
+*.watermark-backup
+*_before_*.jsx
+
+# Duplicate and unused image folders
+frontend/public/images-backup/
+frontend/public/images-backup-*/
+frontend/public/images-new/
+
+# Local test image
+/factory-test.jpg

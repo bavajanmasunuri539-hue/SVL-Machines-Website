@@ -1,0 +1,101 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply font-sans text-slate-700 bg-white antialiased; }
+h1,h2,h3 { @apply font-display text-navy; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-gold; }
+.btn-gold { @apply bg-gold text-navy hover:bg-gold-light; }
+.btn-ghost { @apply border border-white/70 text-white hover:bg-white/10; }
+.input { @apply w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/40; }
+.section { @apply mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8; }
+
+/* SVL MACHINES - IPHONE & ANDROID RESPONSIVE OPTIMIZATION */
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, video, svg {
+  max-width: 100%;
+}
+
+button, a {
+  touch-action: manipulation;
+}
+
+input, textarea, select {
+  font-size: 16px;
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .section {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+
+  h1 {
+    overflow-wrap: break-word;
+  }
+
+  .btn {
+    min-height: 46px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* All phones and tablets */
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 82px;
+  }
+
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  img {
+    height: auto;
+  }
+
+  input, textarea, select {
+    min-height: 46px;
+  }
+}
+
+/* iOS safe areas */
+@supports (padding: env(safe-area-inset-bottom)) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
